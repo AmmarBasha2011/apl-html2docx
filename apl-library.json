@@ -1,0 +1,20 @@
+{
+  "name": "html2docx",
+  "package": "html2docx",
+  "version": "1.0.0",
+  "title": "مكتبة html2docx — مكتبة html2docx للغة APL للغة APL",
+  "description": "مكتبة html2docx للغة APL. كلمات عربية للغة APL تلف حزمة html2docx.",
+  "entry": "html2docx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "html2docx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "html2docx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-html2docx"
+}
